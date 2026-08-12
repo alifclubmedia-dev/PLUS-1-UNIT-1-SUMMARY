@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الْوَحْدَةُ الْأُولَى - Plus One Arabic Unit 1 Summary</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;700&family=Manjari:wght@400;700&display=swap');
+:root {
+  --primary: #0D47A1;
+  --secondary: #1565C0;
+  --accent: #FF6F00;
+  --soft: #E3F2FD;
+  --card-bg: #ffffff;
+  --border: #90CAF9;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: Georgia, serif;
+  background: linear-gradient(160deg, #E3F2FD 0%, #BBDEFB 30%, #E8F5E9 60%, #FFF8E1 100%);
+  color: #1a1a1a;
+  line-height: 1.8;
+  padding: 20px;
+  min-height: 100vh;
+}
+.created-by {
+  text-align: center;
+  background: linear-gradient(90deg, #004D40, #00695C);
+  color: #fff;
+  padding: 10px 16px;
+  font-family: 'Manjari', sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  margin: -20px -20px 0;
+  letter-spacing: 0.5px;
+}
+.pdf-download-bar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: linear-gradient(90deg, #0D47A1, #1565C0);
+  padding: 14px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0 4px 18px rgba(0,0,0,.28);
+  margin: 0 -20px 22px;
+  border-radius: 0 0 16px 16px;
+}
+.pdf-btn {
+  background: linear-gradient(135deg, #ffca28, #f5a623);
+  color: #1a1a1a;
+  border: none;
+  padding: 13px 32px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,.2);
+  transition: transform .2s;
+}
+.pdf-btn:hover { transform: scale(1.05); }
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  background: rgba(255,255,255,.94);
+  border-radius: 24px;
+  padding: 28px 24px;
+  box-shadow: 0 12px 40px rgba(0,0,0,.12);
+  border: 4px solid #fff;
+}
+.header {
+  text-align: center;
+  margin-bottom: 28px;
+  padding-bottom: 18px;
+  border-bottom: 3px dashed #64B5F6;
+}
+.unit-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, #0D47A1, #1565C0);
+  color: #fff;
+  padding: 6px 18px;
+  border-radius: 20px;
+  font-size: .95rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+.main-title {
+  font-family: 'Amiri', 'Noto Naskh Arabic', serif;
+  font-size: 2rem;
+  color: #0D47A1;
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+.sub-title {
+  font-family: 'Manjari', sans-serif;
+  font-size: 1.15rem;
+  color: #1565C0;
+  margin-bottom: 8px;
+}
+.theme-tag {
+  display: inline-block;
+  background: #FFF3E0;
+  color: #E65100;
+  padding: 8px 20px;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: 700;
+  border: 2px solid #FFB74D;
+  margin-top: 6px;
+}
+.section {
+  margin-bottom: 30px;
+  background: #fff;
+  border-radius: 18px;
+  padding: 22px 20px;
+  box-shadow: 0 6px 18px rgba(0,0,0,.08);
+  border: 3px solid #E3F2FD;
+}
+.section-title {
+  font-family: 'Amiri', serif;
+  font-size: 1.35rem;
+  color: #0D47A1;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 2px solid #90CAF9;
+  padding-bottom: 8px;
+}
+.lesson-card {
+  background: linear-gradient(135deg, #E3F2FD, #BBDEFB);
+  border-radius: 16px;
+  padding: 18px;
+  margin-bottom: 16px;
+  border: 2px solid #64B5F6;
+  transition: transform .2s;
+}
+.lesson-card:hover { transform: translateY(-3px); }
+.lesson-num {
+  display: inline-block;
+  background: #0D47A1;
+  color: #fff;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 36px;
+  font-weight: 800;
+  margin-left: 10px;
+}
+.lesson-title-ar {
+  font-family: 'Amiri', serif;
+  font-size: 1.3rem;
+  color: #0D47A1;
+  font-weight: 700;
+}
+.lesson-title-ml {
+  font-family: 'Manjari', sans-serif;
+  font-size: .95rem;
+  color: #37474F;
+  margin-top: 4px;
+}
+.lesson-type {
+  display: inline-block;
+  background: #1565C0;
+  color: #fff;
+  padding: 3px 12px;
+  border-radius: 12px;
+  font-size: .8rem;
+  margin-top: 6px;
+}
+.summary-text {
+  font-family: 'Manjari', sans-serif;
+  font-size: .95rem;
+  color: #37474F;
+  margin-top: 10px;
+  line-height: 1.75;
+}
+.vocab-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+.vocab-item {
+  background: #E3F2FD;
+  border-radius: 12px;
+  padding: 10px;
+  text-align: center;
+  border: 2px solid #90CAF9;
+}
+.vocab-ar {
+  font-family: 'Amiri', serif;
+  font-size: 1.15rem;
+  color: #0D47A1;
+  font-weight: 700;
+}
+.vocab-en {
+  font-size: .8rem;
+  color: #546E7A;
+}
+.vocab-ml {
+  font-family: 'Manjari', sans-serif;
+  font-size: .8rem;
+  color: #37474F;
+  font-weight: 600;
+}
+.values-box {
+  background: linear-gradient(135deg, #FFF3E0, #FFE0B2);
+  border-radius: 14px;
+  padding: 16px;
+  border: 2px solid #FFB74D;
+  margin-top: 12px;
+}
+.values-box h4 {
+  font-family: 'Manjari', sans-serif;
+  color: #E65100;
+  margin-bottom: 8px;
+}
+.values-list {
+  font-family: 'Manjari', sans-serif;
+  font-size: .95rem;
+  color: #BF360C;
+  line-height: 1.85;
+}
+.activity-preview {
+  background: #E8F5E9;
+  border-radius: 12px;
+  padding: 11px 15px;
+  margin: 8px 0;
+  border-right: 5px solid #43A047;
+  font-family: 'Manjari', sans-serif;
+  font-size: .9rem;
+}
+.model-box {
+  background: #E3F2FD;
+  border: 2px solid #90CAF9;
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin-top: 10px;
+  font-size: .95rem;
+  line-height: 1.8;
+}
+.model-label {
+  font-family: 'Manjari', sans-serif;
+  font-weight: 700;
+  color: #0D47A1;
+  font-size: .85rem;
+  margin-bottom: 4px;
+}
+.footer-note {
+  text-align: center;
+  margin-top: 30px;
+  padding: 18px;
+  background: linear-gradient(90deg, #0D47A1, #1565C0);
+  color: #fff;
+  border-radius: 16px;
+  font-family: 'Manjari', sans-serif;
+}
+.footer-note p { margin: 4px 0; }
+.highlight {
+  background: #FFF9C4;
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-weight: 700;
+}
+.ml { font-family: 'Manjari', sans-serif; }
+.ar { font-family: 'Amiri', 'Noto Naskh Arabic', serif; }
+table.simple {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 10px 0;
+  font-size: .88rem;
+}
+table.simple th {
+  background: #0D47A1;
+  color: #fff;
+  padding: 8px;
+}
+table.simple td {
+  border: 1px solid #90CAF9;
+  padding: 7px;
+  text-align: center;
+}
+table.simple tr:nth-child(even) { background: #E3F2FD; }
+@media print {
+  .pdf-download-bar, .created-by { display: none; }
+  body { background: #fff; padding: 0; }
+  .container { box-shadow: none; border: none; }
+}
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+<div class="created-by">Created By KATF STATE IT WING</div>
+<div class="pdf-download-bar">
+  <button class="pdf-btn" onclick="downloadSummaryPDF()">📥 Download PDF · ഡൗൺലോഡ്</button>
+</div>
+
+<div class="container" id="summaryContent">
+  <div class="header">
+    <div class="unit-badge">PLUS ONE · UNIT 1 · الْوَحْدَةُ الْأُولَى</div>
+    <h1 class="main-title ar">الْوَحْدَةُ الْأُولَى</h1>
+    <h2 class="sub-title ml">ഭാഷ · ലോകത്തിലേക്കുള്ള തുറവ് · കേരളം · Language · Openness · Kerala</h2>
+    <div class="theme-tag ml">🌍 ഭാഷയുടെ ശക്തി · യാത്ര · കേരളത്തിന്റെ സൗന്ദര്യം 🌍</div>
+  </div>
+
+  <!-- UNIT OVERVIEW -->
+  <div class="section">
+    <h2 class="section-title ar">📋 إِطَارُ الْوَحْدَةِ · യൂണിറ്റ് അവലോകനം</h2>
+    <div class="ml" style="font-size:1rem;line-height:1.9;">
+      <p><b>Unit:</b> الْوَحْدَةُ الْأُولَى (First Unit)</p>
+      <p><b>Lessons:</b> 3</p>
+      <p>1. اللُّغَةُ هِيَ جَوَازُ سَفَرِكَ (حكاية) – Language is Your Passport</p>
+      <p>2. الِانْفِتَاحُ عَلَى الْعَالَمِ (منظوم) – Openness to the World</p>
+      <p>3. كِيرَلَا – بِلَادُ الشَّوَاطِئِ وَالْغَابَاتِ (أدب الرحلة) – Kerala: Land of Coasts & Forests</p>
+      <p><b>Core Message:</b> ഭാഷ യാത്രയുടെ പാസ്‌പോർട്ടാണ്. യാത്ര അറിവും വ്യക്തിത്വവും വികസിപ്പിക്കുന്നു. കേരളം പ്രകൃതിയുടെ സ്വർഗമാണ്.</p>
+    </div>
+  </div>
+
+  <!-- LESSON 1 -->
+  <div class="section">
+    <h2 class="section-title ar">📖 الدَّرْسُ الْأَوَّلُ</h2>
+    <div class="lesson-card">
+      <span class="lesson-num">1</span>
+      <span class="lesson-title-ar ar">اللُّغَةُ هِيَ جَوَازُ سَفَرِكَ</span>
+      <div class="lesson-title-ml ml">ഭാഷ നിന്റെ യാത്രാപാസ്‌പോർട്ടാണ് · Language is Your Passport</div>
+      <div class="lesson-type">حِكَايَةٌ · Story / Narrative</div>
+      <div class="summary-text ml">
+        ജാബിറും ജാസിമും വിമാനത്താവളത്തിൽ കണ്ടുമുട്ടുന്നു. ജാസിം ദുബൈയിലെ യൂണിയൻ കമ്പനിയിൽ മാനേജറാണ്. ഇംഗ്ലീഷ് & ഫോറിൻ ലാംഗ്വേജസ് യൂണിവേഴ്സിറ്റി (ഹൈദരാബാദ്)യിൽ പഠിച്ചതിനാൽ ജോലി ലഭിച്ചു. ജാബിർ ഭാഷ അവഗണിച്ചതിനാൽ ജോലി കിട്ടുന്നില്ല. കരിയർ കൗൺസിലറുമായി ചർച്ച ചെയ്ത് അറബി പഠിക്കാൻ തീരുമാനിക്കുന്നു. അറബി ഭാഷയുടെ സാധ്യതകൾ (മാധ്യമം, ടൂറിസം, വ്യാപാരം, ഡിപ്ലോമസി) മനസ്സിലാക്കി CV തയ്യാറാക്കുന്നു.
+      </div>
+
+      <h4 class="ml" style="margin-top:14px;color:#0D47A1;">📚 പ്രധാന വാക്കുകൾ · Vocabulary</h4>
+      <div class="vocab-grid">
+        <div class="vocab-item"><div class="vocab-ar ar">جَوَازُ سَفَرٍ</div><div class="vocab-en">Passport</div><div class="vocab-ml">പാസ്‌പോർട്ട്</div></div>
+        <div class="vocab-item"><div class="vocab-ar ar">مَطَارٌ</div><div class="vocab-en">Airport</div><div class="vocab-ml">വിമാനത്താവളം</div></div>
+        <div class="vocab-item"><div class="vocab-ar ar">وَظِيفَةٌ</div><div class="vocab-en">Job</div><div class="vocab-ml">ജോലി</div></div>
+        <div class="vocab-item"><div class="vocab-ar ar">مُسْتَشَارٌ</div><div class="vocab-en">Counselor</div><div class="vocab-ml">കൗൺസിലർ</div></div>
+        <div class="vocab-item"><div class="vocab-ar ar">سِيرَةٌ ذَاتِيَّةٌ</div><div class="vocab-en">CV / Resume</div><div class="vocab-ml">സിവി</div></div>
+        <div class="vocab-item"><div class="vocab-ar ar">إِتْقَانٌ</div><div class="vocab-en">Mastery</div><div class="vocab-ml">പ്രാവീണ്യം</div></div>
+        <div class="vocab-item"><div class="vocab-ar ar">عَوْلَمَةٌ</div><div class="vocab-en">Globalization</div><div class="vocab-ml">ആഗോളവൽക്കരണം</div></div>
+        <div class="vocab-item"><div class="vocab-ar ar">تَرْجَمَةٌ</div><div class="vocab-en">Translation</div><div class="vocab-ml">വിവർത്തനം</div></div>
+        <div class="vocab-item"><div class="vocab-ar ar">دِبْلُومَاسِيَّةٌ</div><div class="vocab-en">Diplomacy</div><div class="vocab-ml">നയതന്ത്രം</div></div>
+        <div class="vocab-item"><div class="vocab-ar ar">خُطْبَةٌ</div><div class="vocab-en">Speech</div><div class="vocab-ml">പ്രസംഗം</div></div>
+      </div>
+
+      <div class="activity-preview ml">📝 <b>പ്രവർത്തനങ്ങൾ · Activities:</b></div>
+
+      <div class="model-box">
+        <div class="model-label">1️⃣ ചർച്ചാ വിഷയങ്ങൾ · Discussion Points</div>
+        <div class="ml">
+          • اللُّغَةُ مِفْتَاحٌ أَسَاسِيٌّ لِلنَّجَاحِ فِي سُوقِ الْعَمَلِ – ഭാഷ തൊഴിൽ വിപണിയിലെ വിജയത്തിന്റെ താക്കോലാണ്<br>
+          • الْقُدْرَةُ اللُّغَوِيَّةُ مَهَارَةٌ مُهِمَّةٌ فِي عَصْرِ الْعَوْلَمَةِ – ആഗോളവൽക്കരണ കാലത്ത് ഭാഷാശേഷി അനിവാര്യം<br>
+          • اللُّغَةُ وَسِيلَةٌ تَبَادُلِ الثَّقَافَاتِ – ഭാഷ സംസ്കാരങ്ങളുടെ കൈമാറ്റ മാർഗമാണ്
+        </div>
+      </div>
+
+      <div class="model-box">
+        <div class="model-label">2️⃣ ഡയലോഗ് പൂരിപ്പിക്കുക · Complete the dialogue (Jabir & Father)</div>
+        <div class="ar">
+          جَابِرٌ: السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ.<br>
+          الْأَبُ: وَعَلَيْكُمُ السَّلَامُ. أَرَاكَ فَرِحًا جِدًّا!<br>
+          جَابِرٌ: نَعَمْ يَا أَبِي. تَشَاوَرْتُ مَعَ الْمُسْتَشَارِ.<br>
+          الْأَبُ: جَمِيلٌ جِدًّا، اللَّهُ يُبَارِكُ فِيكَ.<br>
+          جَابِرٌ: عَزَمْتُ عَلَى مُوَاصَلَةِ دِرَاسَتِي. أُرِيدُ أَنْ أَدْرُسَ اللُّغَةَ الْعَرَبِيَّةَ.<br>
+          الْأَبُ: مُمْتَازٌ، أَفْتَخِرُ بِكَ، وَفَّقَكَ اللَّهُ لِذَلِكَ.
+        </div>
+      </div>
+
+      <div class="model-box">
+        <div class="model-label">3️⃣ സിവി മോഡൽ · Model CV (السِّيرَةُ الذَّاتِيَّةُ)</div>
+        <table class="simple">
+          <tr><th>الْبَيَانُ</th><th>الْإِجَابَةُ</th></tr>
+          <tr><td>الْاسْمُ الْكَامِلُ</td><td>جَابِرٌ عَبْدُ اللَّهِ</td></tr>
+          <tr><td>تَارِيخُ الْمِيلَادِ</td><td>٣٠/١٠/٢٠٠٢ م</td></tr>
+          <tr><td>مَكَانُ الْمِيلَادِ</td><td>بَالَاكَادْ</td></tr>
+          <tr><td>الْهَدَفُ الْمِهْنِيُّ</td><td>فُرْصَةُ عَمَلٍ فِي مَجَالِ التَّرْجَمَةِ وَالْمُوَاصَلَاتِ</td></tr>
+          <tr><td>الْمُؤَهِّلَاتُ</td><td>الْبَكَالُورِيُّوسُ فِي عُلُومِ التِّجَارَةِ + دِبْلُومٌ فِي التَّرْجَمَةِ</td></tr>
+          <tr><td>اللُّغَاتُ</td><td>الْعَرَبِيَّةُ: مُمْتَازٌ | الْإِنْجِلِيزِيَّةُ: جَيِّدٌ</td></tr>
+        </table>
+      </div>
+
+      <div class="model-box">
+        <div class="model-label">4️⃣ الْجُمْلَةُ الِاسْمِيَّةُ وَالْفِعْلِيَّةُ · Nominal & Verbal Sentences</div>
+        <table class="simple">
+          <tr><th>الْكَلِمَاتُ</th><th>جُمْلَةٌ فِعْلِيَّةٌ</th><th>جُمْلَةٌ اسْمِيَّةٌ</th></tr>
+          <tr><td>الْمَعْرِفَةُ / الطُّلَّابُ / يَكْتَسِبُ</td><td>يَكْتَسِبُ الطُّلَّابُ الْمَعْرِفَةَ</td><td>الطُّلَّابُ يَكْتَسِبُونَ الْمَعْرِفَةَ</td></tr>
+          <tr><td>إِلَى / الْمَدْرَسَةِ / الدَّارِسُونَ / يَجِيءُ</td><td>يَجِيءُ الدَّارِسُونَ إِلَى الْمَدْرَسَةِ</td><td>الدَّارِسُونَ يَجِيئُونَ إِلَى الْمَدْرَسَةِ</td></tr>
+          <tr><td>الْكِتَابُ / الدَّارِسُونَ / يَقْرَؤُونَ</td><td>يَقْرَأُ الدَّارِسُونَ الْكِتَابَ</td><td>الدَّارِسُونَ يَقْرَؤُونَ الْكِتَابَ</td></tr>
+        </table>
+      </div>
+
+      <div class="model-box">
+        <div class="model-label">5️⃣ വിവർത്തനം · Translation</div>
+        <div class="ml">
+          Ar → En:<br>
+          1. أَنَا قَادِمٌ مِنْ لَنْدَنَ → I am coming from London<br>
+          2. أُرِيدُ أَنْ أُوَاصِلَ دِرَاسَتِي → I want to continue my studies<br>
+          3. أَنَا طَبِيبٌ فِي مُسْتَشْفَى «الْهِلَالِ» → I am a doctor at Al-Hilal Hospital<br><br>
+          En → Ar:<br>
+          1. This is my school. It is beautiful → هَذِهِ مَدْرَسَتِي. هِيَ جَمِيلَةٌ<br>
+          2. This is Salim. He is writing a letter → هَذَا سَلِيمٌ. هُوَ يَكْتُبُ رِسَالَةً<br>
+          3. These are students. They are going to school → هَؤُلَاءِ طُلَّابٌ. هُمْ يَذْهَبُونَ إِلَى الْمَدْرَسَةِ
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LESSON 2 -->
+  <div class="section">
+    <h2 class="section-title ar">📜 الدَّرْسُ الثَّانِي</h2>
+    <div class="lesson-card" style="background:linear-gradient(135deg,#FFF3E0,#FFE0B2);border-color:#FFB74D;">
+      <span class="lesson-num" style="background:#E65100;">2</span>
+      <span class="lesson-title-ar ar" style="color:#E65100;">الِانْفِتَاحُ عَلَى الْعَالَمِ</span>
+      <div class="lesson-title-ml ml">ലോകത്തിലേക്കുള്ള തുറവ് · Openness to the World</div>
+      <div class="lesson-type" style="background:#E65100;">مَنْظُومٌ · Poem (Imam al-Shafi'i)</div>
+      <div class="summary-text ml">
+        ഇമാം ശാഫിഈയുടെ (150–204 AH) കവിത. യാത്രയുടെ പ്രയോജനങ്ങൾ: അറിവ് വികസിപ്പിക്കുക, വ്യക്തിത്വം മെച്ചപ്പെടുത്തുക, യഥാർത്ഥ വിശ്രമം അധ്വാനത്തിലാണ്. നിശ്ചലമായ വെള്ളം മലിനമാകുന്നു; ഒഴുകുമ്പോൾ ശുദ്ധമാകുന്നു. സിംഹം കുഴിയിൽ നിന്ന് പുറത്തുവന്നാൽ മാത്രം ഇരയെ പിടിക്കുന്നു. അമ്പ് വില്ലിൽ നിന്ന് പുറപ്പെട്ടാൽ മാത്രം ലക്ഷ്യത്തിലെത്തുന്നു. സ്വർണം മണ്ണിൽ കിടന്നാൽ മണ്ണുപോലെ; പുറത്തെടുത്താൽ വിലയേറിയതാകുന്നു.
+      </div>
+      <div class="summary-text ar" style="background:#FFF8E1;padding:10px;border-radius:10px;margin-top:8px;font-size:1.05rem;">
+        مَا فِي الْمُقَامِ لِذِي عَقْلٍ وَذِي أَدَبٍ<br>
+        مِنْ رَاحَةٍ فَدَعِ الْأَوْطَانَ وَاغْتَرِبِ<br>
+        إِنِّي رَأَيْتُ وُقُوفَ الْمَاءِ يُفْسِدُهُ<br>
+        إِنْ سَاحَ طَابَ وَإِنْ لَمْ يَجْرِ لَمْ يَطِبِ
+      </div>
+
+      <div class="vocab-grid">
+        <div class="vocab-item"><div class="vocab-ar ar">اغْتَرِبْ</div><div class="vocab-en">Travel / Emigrate</div><div class="vocab-ml">യാത്ര ചെയ്യുക</div></div>
+        <div class="vocab-item"><div class="vocab-ar ar">نَصَبٌ</div><div class="vocab-en">Hardship / Toil</div><div class="vocab-ml">അധ്വാനം</div></div>
+        <div class="vocab-item"><div class="vocab-ar ar">سَاحَ</div><div class="vocab-en">Flowed</div><div class="vocab-ml">ഒഴുകി</div></div>
+        <div class="vocab-item"><div class="vocab-ar ar">افْتَرَسَتْ</div><div class="vocab-en">Preyed</div><div class="vocab-ml">ഇരയാക്കി</div></div>
+        <div class="vocab-item"><div class="vocab-ar ar">عَزَّ</div><div class="vocab-en">Became precious</div><div class="vocab-ml">വിലയേറിയതായി</div></div>
+        <div class="vocab-item"><div class="vocab-ar ar">حَطَبٌ</div><div class="vocab-en">Firewood</div><div class="vocab-ml">വിറക്</div></div>
+      </div>
+
+      <div class="activity-preview ml">📝 <b>പ്രവർത്തനങ്ങൾ · Activities:</b></div>
+
+      <div class="model-box">
+        <div class="model-label">1️⃣ കവിതയുടെ ചോദ്യങ്ങൾ · Comprehension</div>
+        <div class="ml">
+          1. مَا هِيَ إِيجَابِيَّاتُ السَّفَرِ؟ → അറിവ് വികസിപ്പിക്കുക, വ്യക്തിത്വം മെച്ചപ്പെടുത്തുക, അനുഭവം നേടുക<br>
+          2. كَيْفَ نَشْعُرُ بِالرَّاحَةِ الْحَقِيقِيَّةِ؟ → فِي الْعَمَلِ وَالْمُثَابَرَةِ (അധ്വാനത്തിലും യാത്രയിലും)<br>
+          3. مَتَى يَطِيبُ الْمَاءُ؟ → إِذَا سَاحَ وَجَرَى (ഒഴുകുമ്പോൾ)<br>
+          4. كَيْفَ يَصِلُ السَّهْمُ إِلَى هَدَفِهِ؟ → بِفِرَاقِ الْقَوْسِ (വില്ലിൽ നിന്ന് പുറപ്പെട്ടാൽ)<br>
+          5. كَيْفَ تَظْهَرُ قِيمَةُ الْإِنْسَانِ؟ → بِالسَّفَرِ وَالِاجْتِهَادِ
+        </div>
+      </div>
+
+      <div class="model-box">
+        <div class="model-label">2️⃣ വരികൾ പൊരുത്തപ്പെടുത്തുക · Match lines</div>
+        <div class="ml">
+          • الْإِنْسَانُ يَضْعُفُ عَقْلُهُ إِنْ لَمْ يَسْتَعِدَّ لِلسَّفَرِ → وُقُوفَ الْمَاءِ يُفْسِدُهُ<br>
+          • الْإِنْسَانُ إِنْ لَمْ يَتَحَرَّكْ لَا تَظْهَرُ قِيمَتُهُ → وَالتِّبْرُ كَالتُّرْبِ مُلْقًى فِي أَمَاكِنِهِ<br>
+          • قِيمَةُ الذَّهَبِ → فَإِنْ تَغَرَّبَ هَذَا عَزَّ مَطْلَبُهُ
+        </div>
+      </div>
+
+      <div class="model-box">
+        <div class="model-label">3️⃣ കവിയുടെ ജീവചരിത്രം · Poet Biography</div>
+        <div class="ml">
+          مُحَمَّدُ بْنُ إِدْرِيسَ الشَّافِعِيُّ – وُلِدَ ١٥٠ هـ فِي غَزَّةَ – نَشَأَ يَتِيمًا – تَعَلَّمَ اللُّغَةَ وَالْقُرْآنَ وَالْحَدِيثَ – آثارُهُ: دِيوَانُ الشَّافِعِيِّ، الْأُمُّ، الرِّسَالَةُ – تُوُفِّيَ ٢٠٤ هـ فِي مِصْرَ
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LESSON 3 -->
+  <div class="section">
+    <h2 class="section-title ar">🌴 الدَّرْسُ الثَّالِثُ</h2>
+    <div class="lesson-card" style="background:linear-gradient(135deg,#E8F5E9,#C8E6C9);border-color:#81C784;">
+      <span class="lesson-num" style="background:#2E7D32;">3</span>
+      <span class="lesson-title-ar ar" style="color:#2E7D32;">كِيرَلَا – بِلَادُ الشَّوَاطِئِ وَالْغَابَاتِ</span>
+      <div class="lesson-title-ml ml">കേരളം – തീരങ്ങളുടെയും വനങ്ങളുടെയും നാട് · Kerala: Land of Coasts & Forests</div>
+      <div class="lesson-type" style="background:#2E7D32;">أَدَبُ الرِّحْلَةِ · Travel Literature</div>
+      <div class="summary-text ml">
+        കേരളം പ്രകൃതി സൗന്ദര്യത്തിന്റെ നാട്: നദികൾ, ശാന്തമായ തീരങ്ങൾ, പച്ചക്കുന്നുകൾ, വന്യജീവി സങ്കേതങ്ങൾ, ആയുർവേദ ആശുപത്രികൾ. <b>മൂന്നാർ</b> – ചായത്തോട്ടങ്ങൾ, മലകൾ, വെള്ളച്ചാട്ടങ്ങൾ, ഇരവികുളം നാഷണൽ പാർക്ക് (നീലഗിരി താർ). <b>ബാക്ക്വാട്ടേഴ്സ്</b> – ആലപ്പുഴ «കിഴക്കിന്റെ വെനീസ്». ഹൗസ്‌ബോട്ട് യാത്രകൾ. തിരുവനന്തപുരം – കോവളം, പദ്മനാഭസ്വാമി ക്ഷേത്രം.
+      </div>
+
+      <div class="vocab-grid">
+        <div class="vocab-item"><div class="vocab-ar ar">شَوَاطِئُ</div><div class="vocab-en">Coasts / Beaches</div><div class="vocab-ml">തീരങ്ങൾ</div></div>
+        <div class="vocab-item"><div class="vocab-ar ar">غَابَاتٌ</div><div class="vocab-en">Forests</div><div class="vocab-ml">വനങ്ങൾ</div></div>
+        <div class="vocab-item"><div class="vocab-ar ar">مَحْمِيَّةٌ</div><div class="vocab-en">Sanctuary / Park</div><div class="vocab-ml">സങ്കേതം</div></div>
+        <div class="vocab-item"><div class="vocab-ar ar">مِيَاهٌ خَلْفِيَّةٌ</div><div class="vocab-en">Backwaters</div><div class="vocab-ml">ബാക്ക്വാട്ടേഴ്സ്</div></div>
+        <div class="vocab-item"><div class="vocab-ar ar">قَوَارِبُ مَنْزِلِيَّةٌ</div><div class="vocab-en">Houseboats</div><div class="vocab-ml">ഹൗസ്‌ബോട്ടുകൾ</div></div>
+        <div class="vocab-item"><div class="vocab-ar ar">مَزَارِعُ الشَّايِ</div><div class="vocab-en">Tea plantations</div><div class="vocab-ml">ചായത്തോട്ടങ്ങൾ</div></div>
+      </div>
+
+      <div class="activity-preview ml">📝 <b>പ്രവർത്തനങ്ങൾ · Activities:</b></div>
+
+      <div class="model-box">
+        <div class="model-label">1️⃣ ചോദ്യങ്ങൾ · Questions</div>
+        <div class="ml">
+          1. مَا هِيَ الْوِجْهَاتُ السِّيَاحِيَّةُ الْمَشْهُورَةُ فِي كِيرَلَا؟ → مُونَار، آلَابُوزَا (Backwaters)، كُوفَالَام، شَنْغُومُوغَام<br>
+          2. مَا هُوَ الشِّعَارُ الرَّسْمِيُّ السِّيَاحِيُّ؟ → «God's Own Country» / جَنَّةُ اللَّهِ عَلَى الْأَرْضِ<br>
+          3. مَاذَا تَشْتَهِرُ بِهِ مُونَار؟ → مَزَارِعُ الشَّايِ، الْجِبَالُ، الشَّلَّالَاتُ، الْهَوَاءُ النَّقِيُّ
+        </div>
+      </div>
+
+      <div class="model-box">
+        <div class="model-label">2️⃣ മൂന്നാറിലേക്കുള്ള യാത്ര · Travel to Munnar (from TVM)</div>
+        <div class="ml">
+          <b>بِالْحَافِلَةِ:</b> نَحْوَ ٦ سَاعَاتٍ مُبَاشِرَةً<br>
+          <b>بِالْقِطَارِ + الْحَافِلَةِ:</b> قِطَارٌ إِلَى أَلُوَا (٥ سَاعَاتٍ) + حَافِلَةٌ/تَاكْسِي (سَاعَتَانِ)
+        </div>
+      </div>
+
+      <div class="model-box">
+        <div class="model-label">3️⃣ ടൂറിസം ബ്രോഷർ മോഡൽ · Tourism Brochure Model</div>
+        <div class="ar" style="background:#E8F5E9;padding:10px;border-radius:8px;">
+          كِيرَلَا هُولِيدَايْزْ – مُونَار، كِيرَلَا<br>
+          بَرْنَامَجُ الرِّحْلَةِ الْجَمَاعِيَّةِ / الْفَرْدِيَّةِ – لَيْلَةٌ وَاحِدَةٌ<br>
+          • إِقَامَةٌ لَيْلَةً وَاحِدَةً فِي مُونَار<br>
+          • تَجْرِبَةُ حَفْلَةِ نَارْ<br>
+          • جَمِيعُ الْوَجَبَاتِ<br>
+          • جَوْلَةُ سَفَارِي<br>
+          السِّعْرُ: ١٫٧٠٠ رُوبِيَةً هِنْدِيَّةً
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- KEY VALUES -->
+  <div class="section">
+    <h2 class="section-title ar">💎 الْقِيَمُ وَالْمَفَاهِيمُ · പ്രധാന മൂല്യങ്ങൾ</h2>
+    <div class="values-box">
+      <h4 class="ml">🌟 ഈ യൂണിറ്റിൽ നിന്ന് പഠിക്കേണ്ടത്:</h4>
+      <div class="values-list">
+        ✅ <b>اللُّغَةُ جَوَازُ سَفَرٍ</b> – ഭാഷ യാത്രയുടെയും അവസരങ്ങളുടെയും പാസ്‌പോർട്ടാണ്<br>
+        ✅ <b>أَهَمِّيَّةُ تَعَلُّمِ اللُّغَاتِ</b> – ഭാഷകൾ പഠിക്കുന്നതിന്റെ പ്രാധാന്യം (തൊഴിൽ, സംസ്കാരം)<br>
+        ✅ <b>فَوَائِدُ السَّفَرِ</b> – യാത്ര അറിവും വ്യക്തിത്വവും വികസിപ്പിക്കുന്നു<br>
+        ✅ <b>الرَّاحَةُ فِي الْعَمَلِ</b> – യഥാർത്ഥ വിശ്രമം അധ്വാനത്തിലാണ്<br>
+        ✅ <b>كِيرَلَا جَنَّةٌ</b> – കേരളം പ്രകൃതിയുടെ സ്വർഗമാണ് (God's Own Country)
+      </div>
+    </div>
+  </div>
+
+  <!-- QUICK REVISION -->
+  <div class="section">
+    <h2 class="section-title ar">🔄 مُرَاجَعَةٌ سَرِيعَةٌ · ദ്രുത പുനരവലോകനം</h2>
+    <div class="activity-preview ml"><b>1.</b> ആദ്യ പാഠം? → <span class="highlight">اللُّغَةُ هِيَ جَوَازُ سَفَرِكَ</span></div>
+    <div class="activity-preview ml"><b>2.</b> രണ്ടാം പാഠം? → <span class="highlight">الِانْفِتَاحُ عَلَى الْعَالَمِ</span> (Imam al-Shafi'i)</div>
+    <div class="activity-preview ml"><b>3.</b> മൂന്നാം പാഠം? → <span class="highlight">كِيرَلَا – بِلَادُ الشَّوَاطِئِ وَالْغَابَاتِ</span></div>
+    <div class="activity-preview ml"><b>4.</b> ഭാഷയുടെ പ്രാധാന്യം? → <span class="highlight">തൊഴിൽ + ആഗോളവൽക്കരണം + സംസ്കാരം</span></div>
+    <div class="activity-preview ml"><b>5.</b> യാത്രയുടെ തത്ത്വചിന്ത? → <span class="highlight">നിശ്ചലത = മലിനീകരണം; ചലനം = ശുദ്ധി + മൂല്യം</span></div>
+    <div class="activity-preview ml"><b>6.</b> കേരള ടൂറിസം സ്ലോഗൻ? → <span class="highlight">God's Own Country</span></div>
+  </div>
+
+  <div class="footer-note">
+    <p class="ar" style="font-size:1.2rem;">🌍 اللُّغَةُ جَوَازُ سَفَرِكَ · كِيرَلَا جَنَّةٌ 🌍</p>
+    <p>Language is Your Passport · Kerala is Paradise</p>
+    <p style="margin-top:10px;font-size:.9rem;">Kerala Plus One Arabic · Unit 1 Full Summary</p>
+    <p style="font-size:.85rem;opacity:.9;margin-top:4px;">Created By KATF STATE IT WING</p>
+  </div>
+</div>
+
+<script>
+async function downloadSummaryPDF() {
+  const btn = document.querySelector('.pdf-btn');
+  const orig = btn.innerHTML;
+  btn.disabled = true;
+  btn.innerHTML = '⏳ Preparing PDF...';
+  try {
+    const el = document.getElementById('summaryContent');
+    const canvas = await html2canvas(el, { scale: 2, backgroundColor: '#ffffff', useCORS: true });
+    const img = canvas.toDataURL('image/jpeg', 0.95);
+    const { jsPDF } = window.jspdf;
+    const pdf = new jsPDF('p', 'pt', 'a4');
+    const pw = pdf.internal.pageSize.getWidth();
+    const ph = pdf.internal.pageSize.getHeight();
+    const iw = pw;
+    const ih = canvas.height * iw / canvas.width;
+    let hLeft = ih, pos = 0;
+    pdf.addImage(img, 'JPEG', 0, pos, iw, ih);
+    hLeft -= ph;
+    while (hLeft > 0) {
+      pos = hLeft - ih;
+      pdf.addPage();
+      pdf.addImage(img, 'JPEG', 0, pos, iw, ih);
+      hLeft -= ph;
+    }
+    pdf.save('PlusOne_Unit1_Summary.pdf');
+  } catch (e) {
+    alert('PDF error: ' + e.message);
+  } finally {
+    btn.disabled = false;
+    btn.innerHTML = orig;
+  }
+}
+</script>
+</body>
+</html>
